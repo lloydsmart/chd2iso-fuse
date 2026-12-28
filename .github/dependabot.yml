@@ -8,6 +8,8 @@ updates:
     target-branch: develop
     labels: [dependencies, cargo]
     open-pull-requests-limit: 10
+    allow:
+      - dependency-type: all
     groups:
       routine:
         update-types: [minor, patch]
